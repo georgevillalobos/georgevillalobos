@@ -20,9 +20,16 @@ A real-time research dashboard for public prediction markets — it follows the 
 - **[ship-pwa-to-stores](https://github.com/georgevillalobos/ship-pwa-to-stores)** — a step-by-step playbook for turning a local web app into a real, installable app on the Microsoft Store, Google Play, and iOS. Every gotcha that cost me hours, marked.
 - **[prediction-agent-skeleton](https://github.com/georgevillalobos/prediction-agent-skeleton)** — a clean, runnable reference skeleton for a self-grading, real-time research agent. The architecture and the patterns (grading, news→LLM routing, the venue facade) — bring your own edge.
 
+### 🌐 Web — PVG Websites
+
+Bilingual (EN/ES) one-page sites for small businesses — hand-coded HTML/CSS/JS, mobile-first, no build step, deployed on GitHub Pages with a custom domain.
+
+- 🌍 **Live:** [pvgwebsites.com](https://pvgwebsites.com) — portfolio plus two demo sites ([bakery](https://pvgwebsites.com/demos/bakery/) · [taquería](https://pvgwebsites.com/demos/taqueria/))
+- 📦 **Repo:** [pvgwebsites](https://github.com/georgevillalobos/pvgwebsites)
+
 ### 🛠️ What I work with
 
-`Python` · `Preact / PWA` · `LLM APIs` · `Cloudflare` · `Azure` · `PWABuilder` · `GitHub`
+`Python` · `HTML / CSS / JS` · `Preact / PWA` · `LLM APIs` · `Cloudflare` · `Azure` · `PWABuilder` · `GitHub`
 
 ### 👋 Find me
 
